@@ -1,0 +1,273 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* ========== THEME ========== */
+.dark-bg {
+    background: #0f0f0f;
+    min-height: 100vh;
+}
+
+/* ========== NAV ========== */
+.top-nav {
+    text-align: center;
+    padding: 14px;
+    background: #111;
+}
+
+.top-nav a {
+    color: #e5e7eb;
+    margin: 0 14px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.top-nav a:hover,
+.top-nav a.active {
+    color: #ff7a3d;
+}
+
+/* ========== HOME ========== */
+.home {
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+}
+
+.home-content {
+    max-width: 1000px;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.hello {
+    color: #ff7a3d;
+    font-size: 0.9rem;
+}
+
+.home-text h1 {
+    color: #111;
+}
+
+.role {
+    color: #555;
+}
+
+.desc {
+    color: #666;
+    margin: 12px 0;
+}
+
+/* SOCIAL ICONS – FIXED */
+.social a {
+    margin-right: 16px;
+    color: #555;
+    font-size: 1.3rem;
+    transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.social a:hover {
+    color: #ff7a3d;
+    transform: translateY(-4px);
+}
+
+.home-img img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #ff7a3d;
+}
+
+/* ========== COMMON PAGE ========== */
+.page {
+    padding: 50px 20px;
+}
+
+.page-title {
+    color: white;
+    border-left: 4px solid #ff7a3d;
+    padding-left: 10px;
+    margin-bottom: 30px;
+}
+
+/* CENTERED PAGES (Education, Skills) */
+.centered .content-box {
+    max-width: 800px;
+    margin: auto;
+}
+
+/* LEFT ALIGNED PAGES (Projects, Achievements) */
+.left .content-box {
+    max-width: 900px;
+    margin-left: 0;
+}
+
+/* ========== CARDS (BASE) ========== */
+.card,
+.project,
+.achieve {
+    background: #ffffff;
+    padding: 14px 18px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+    transition: all 0.3s ease;
+    border-left: 4px solid transparent;
+}
+
+/* HOVER – EDUCATION / PROJECTS / ACHIEVEMENTS */
+.card:hover,
+.project:hover,
+.achieve:hover {
+    transform: translateX(6px);
+    border-left: 4px solid #ff7a3d;
+    box-shadow: 0 10px 22px rgba(255, 122, 61, 0.3);
+}
+
+/* ========== EDUCATION ========== */
+
+
+.edu-list {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+/* SAME WIDTH FOR ALL */
+.edu {
+    background: #ffffff;
+    padding: 12px 16px;
+    border-radius: 10px;
+
+    width: 360px;
+    /* 🔑 SAME SIZE */
+    max-width: 90%;
+
+    transition: all 0.25s ease;
+    border-left: 3px solid transparent;
+}
+
+/* text spacing */
+.edu h4 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.edu p {
+    margin: 4px 0 6px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* GPA badge */
+.edu-gpa {
+    display: inline-block;
+    background: #ff7a3d;
+    color: #111;
+    padding: 3px 8px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+/* hover effect */
+.edu:hover {
+    transform: translateX(6px);
+    border-left: 3px solid #ff7a3d;
+    box-shadow: 0 6px 14px rgba(255, 122, 61, 0.25);
+}
+
+
+
+/* ========== SKILLS ========== */
+.skill {
+    margin-bottom: 16px;
+}
+
+.skill label {
+    color: #fff;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.skill div {
+    background: #2a2a2a;
+    height: 8px;
+}
+
+.skill span {
+    display: block;
+    height: 100%;
+    background: #4ade80;
+}
+
+/* ========== PROJECT TITLE HIGHLIGHT ========== */
+.project h4 {
+    transition: color 0.25s ease;
+}
+
+.project:hover h4 {
+    color: #ff7a3d;
+}
+
+/* =========================
+   ACHIEVEMENTS – SAME SIZE CARDS
+========================= */
+
+.achievement-list {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.ach-card {
+    background: #ffffff;
+    padding: 12px 16px;
+    border-radius: 10px;
+
+    width: 360px;
+
+    max-width: 90%;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    transition: all 0.25s ease;
+    border-left: 3px solid transparent;
+}
+
+.ach-icon {
+    font-size: 1.2rem;
+}
+
+.ach-text {
+    font-size: 0.95rem;
+    color: #111;
+}
+
+/* hover effect */
+.ach-card:hover {
+    transform: translateX(6px);
+    border-left: 3px solid #ff7a3d;
+    box-shadow: 0 6px 14px rgba(255, 122, 61, 0.25);
+}
+
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+    .home-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
